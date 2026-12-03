@@ -47,7 +47,7 @@
 
     <ItemGroup>
         <PackageReference Include="Soenneker.DnsClient.Util" Version="11.0.1322" />
-        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3355" />
+        <PackageReference Include="Soenneker.Utils.String" Version="11.0.3356" />
         <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.758" />
     </ItemGroup>
 </Project>
