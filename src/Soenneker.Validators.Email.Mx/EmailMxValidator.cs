@@ -1,4 +1,4 @@
-using System.Linq;
+using DnsClient.Protocol;
 using System.Threading;
 using System.Threading.Tasks;
 using DnsClient;
@@ -32,8 +32,12 @@ public sealed class EmailMxValidator : Validator.Validator, IEmailMxValidator
         if (result.HasError)
             return false;
 
-        if (result.Answers.MxRecords().Any())
-            return true;
+        var answers = result.Answers;
+        for (int i = 0; i < answers.Count; i++)
+        {
+            if (answers[i] is MxRecord)
+                return true;
+        }
 
         return false;
     }
